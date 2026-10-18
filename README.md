@@ -1,3 +1,5 @@
+> **Archived October 17, 2026.** Canonical copy: `skills/coder-tdd-qa-lite/` in [dev-rigor-stack-lite](https://github.com/scottconverse/dev-rigor-stack-lite). As of [commit 9855340](https://github.com/scottconverse/dev-rigor-stack-lite/commit/9855340) that copy carries this repo's rules at their original strictness (baseline before you change, TDD for logic changes, incremental checkpoints, the full report contract and release gate), plus `SKILL-LITE.md` and the sync checker as `tools/check_sync_coder_tdd_qa.py` (passing). Install from -lite. This repository is read-only; history and issues are preserved.
+
 # coder-tdd-qa
 
 A portable rulebook for AI coding agents: test-driven development, honest
