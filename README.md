@@ -2,6 +2,8 @@
 
 # coder-tdd-qa
 
+This archived rulebook for test-driven, honestly verified agent coding now lives in dev-rigor-stack-lite as coder-tdd-qa-lite. [A Fork Commons project](https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record).
+
 A portable rulebook for AI coding agents: test-driven development, honest
 verification, and a size-gated release checklist — plain markdown that works in
 Claude Code, Codex, or any agent that reads instructions. Ships in two forms:
